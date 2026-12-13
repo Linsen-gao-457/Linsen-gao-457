@@ -4,11 +4,9 @@ I study the mathematical foundations of machine learning, and how theory becomes
 
 **Interests** &nbsp; Statistical learning theory · Information theory · Optimization
 
-### Selected work
+### Repo I make technical contribution to
 
-**[PRML Reproduction](https://github.com/Linsen-gao-457/PRML-Reproduction)**<br>
-Implementations and reproducible figures from Bishop's _Pattern Recognition and Machine Learning_.<br>
-<sub>Python · NumPy</sub>
+[![PRML-Reproduction](https://github-readme-stats.vercel.app/api/pin/?username=Linsen-gao-457&repo=PRML-Reproduction)](https://github.com/Linsen-gao-457/PRML-Reproduction)
 
 ### Education
 
@@ -19,6 +17,8 @@ Implementations and reproducible figures from Bishop's _Pattern Recognition and 
 
 Python · C++ · NumPy · PyTorch · scikit-learn
 
----
+### Connect with me
 
-[Website](https://linsen-gao-457.github.io)
+<a href="https://linsen-gao-457.github.io"><img src="assets/website.svg" alt="Website" width="28" height="28"></a>
+&nbsp;
+<a href="https://www.linkedin.com/in/linsen%EF%BC%88forrest%EF%BC%89-gao-690618326/"><img src="assets/linkedin.svg" alt="LinkedIn" width="28" height="28"></a>
