@@ -1,6 +1,6 @@
 # Hi, I'm Forrest
 
-I study the mathematical foundations of machine learning, and how theory becomes practical algorithms.
+I am a phd student at Uottawa.
 
 **Interests** &nbsp; Machine Leraning · Information theory
 
