@@ -2,7 +2,7 @@
 
 I study the mathematical foundations of machine learning, and how theory becomes practical algorithms.
 
-**Interests** &nbsp; Statistical learning theory · Information theory · Optimization
+**Interests** &nbsp; Machine Leraning · Information theory
 
 ### Repo I make technical contribution to
 
@@ -15,7 +15,7 @@ I study the mathematical foundations of machine learning, and how theory becomes
 
 ### Tools
 
-Python · C++ · NumPy · PyTorch · scikit-learn
+Python · C++ · NumPy · Java · PyTorch · scikit-learn
 
 ### Connect with me
 
