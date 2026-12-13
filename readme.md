@@ -1,8 +1,8 @@
 # Hi, I'm Forrest
 
-I am a phd student at Uottawa.
+I am a PhD student at Uottawa.
 
-**Interests** &nbsp; Machine Leraning · Information theory
+**Interests** &nbsp; Machine Leraning
 
 ### Repo I make technical contribution to
 
