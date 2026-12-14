@@ -2,7 +2,7 @@
 
 I am a PhD student at Uottawa.
 
-**Interests** &nbsp; Machine Leraning
+**Interests** &nbsp; Machine Learning
 
 ### Repo I make technical contribution to
 
